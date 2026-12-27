@@ -1,0 +1,6 @@
+{
+  "name": "Ёлка на грани",
+  "description": "Кооперативный и дуэльный физический хаос на живой качающейся новогодней ёлке с настоящими проводами гирлянды и мультиплеером P2P по коду комнаты.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
